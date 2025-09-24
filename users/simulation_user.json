@@ -1,0 +1,40 @@
+{
+  "levels": {
+    "1": {
+      "history": 24,
+      "last_percentage": 0.7285507893376371
+    },
+    "2": {
+      "history": 24,
+      "last_percentage": 0.7436313010411018
+    },
+    "3": {
+      "history": 24,
+      "last_percentage": 0.7653574619698219
+    },
+    "4": {
+      "history": 24,
+      "last_percentage": 0.7902437917609014
+    },
+    "5": {
+      "history": 24,
+      "last_percentage": 0.8154145367495932
+    },
+    "6": {
+      "history": 24,
+      "last_percentage": 0.8390243053048778
+    },
+    "7": {
+      "history": 24,
+      "last_percentage": 0.860162527840601
+    },
+    "8": {
+      "history": 24,
+      "last_percentage": 0.8785621952299956
+    },
+    "9": {
+      "history": 24,
+      "last_percentage": 0.8943212996657977
+    }
+  }
+}

@@ -1,0 +1,9 @@
+users/bernardo.json
+users/sandra.json
+__pycache__/
+*/__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+plots/*.png
